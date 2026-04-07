@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    color: navy;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a {
+    color: white;
+    background-color: #ff69b4;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+main {
+    display: flex;           /* Esto pone el aside y el article uno al lado del otro */
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+ aside {
+    background-color: #fff9c4;   /* Amarillo suave como en la imagen */
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+article {
+    background-color: #e0f7fa;   /* Azul clarito */
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+figure {
+    text-align: center;
+}
+
+ img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: lightgreen;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
